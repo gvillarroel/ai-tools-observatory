@@ -1,0 +1,18 @@
+{
+  "edition": "English synthetic showcase",
+  "sha256": "f4010e62af21ce343e9716a367b8adcec71d0f6abe100f0f715776137895d824",
+  "bytes": 669514,
+  "gzipBytes": 226212,
+  "months": [
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "people": 15000,
+  "teams": 150,
+  "dailyRecords": 505180,
+  "sampleProfiles": 18,
+  "reviewed": "2026-12-13",
+  "lastCheck": "2026-12-14T01:12:09.867Z",
+  "reviewItems": 36
+}
