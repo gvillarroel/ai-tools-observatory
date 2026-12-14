@@ -1,6 +1,6 @@
 # AI Tools Observatory
 
-[Open the English dashboard](https://gvillarroel.github.io/ai-tools-observatory/) · [Replication guide](REPLICATION.md) · [Release measurements](https://github.com/gvillarroel/ai-tools-observatory/blob/main/release.json)
+[Open the English dashboard](https://gvillarroel.github.io/ai-tools-observatory/) · [Compare models](https://gvillarroel.github.io/ai-tools-observatory/#models) · [Replication guide](REPLICATION.md) · [Release measurements](https://github.com/gvillarroel/ai-tools-observatory/blob/main/release.json)
 
 Explore how an organization of 15,000 people might use six AI tools. The example covers September, October and November 2026. It includes 150 teams across three divisions. The 18 people in Platform Engineering are part of those totals.
 
@@ -15,6 +15,16 @@ Explore how an organization of 15,000 people might use six AI tools. The example
 | How can I improve? | **My usage** → **Quality & cost** | Expand **Model spend estimate** for metered usage, then compare your checks with a volunteer on the same exercises. Try Lite v2 for code review and for summaries. Inspect the difference in test results before considering a cheaper model. |
 | Did we miss a setting? | **Access audit** → **Review differences** | Choose a reference tool and target. Open a setting for product evidence and simulated policy. **Enabled connections** lists and exports the recorded connections. |
 | Which tools and providers fit my work? | **Compare** → **Add a use case** | Pick a workflow, adjust the selected features and choose **Suggest a tool set**. Switch to **By provider** to evaluate a subscription, API key or cloud account. **Connections** compares individual apps. |
+
+### Which model is worth trying?
+
+Open [Compare → By model](https://gvillarroel.github.io/ai-tools-observatory/#models) or choose **Compare models and benchmarks** from **My usage** or **My team**. Start with 1,000 attempts, 90% acceptance and any first-token time.
+
+- For **Code review**, Lite v2 passes 33 of 40 cases. Core v2 passes 38. Set the mean **First token** limit to one second and see why no option qualifies.
+- Return to **Any** and choose **Document summary**. Both current models pass 38 of 40 cases. Lite v2 costs $48.75 less for the sample batch.
+- Select **Artificial Analysis** to find real [model comparisons](https://artificialanalysis.ai/leaderboards/models), task-specific research and evaluation methods. The dashboard never imports those scores into the public example. The illustrated prices, lab scores and timings are simulated.
+
+The model view has no CSV. Expand **Rates, test conditions and limits** for the calculation and assumptions. Compare these scenarios separately from a person's activity and practice costs.
 
 ### Reading the numbers
 
