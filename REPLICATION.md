@@ -99,6 +99,8 @@ Keep the operator configuration, license, raw responses and private report out o
 
 ## 6. Maintain the catalog and identify gaps
 
+For the proposed implementation, follow the [data service handoff](IMPLEMENTATION.md). It includes [the exact comparison and audit exports](docs/views.md) and [the authorized pilot checklist](docs/validation.md#authorized-pilot). The existing allowlist convention below applies to the fictional example only. In a real workspace, an omitted setting needs an explicit reason and never establishes a denial by itself.
+
 Run the research worker independently of visitors. The reference implementation uses Pi Durable. Seed official URLs and stable identifiers, enforce host and redirect policies, respect crawl restrictions, fingerprint relevant documents and retain a private checkpoint. Reuse unchanged extractions and provider checks. Retry transient failures within limits. Put unconfirmed features and provider routes into a review queue. Recheck the cited passages when sources change. Record decisions and account for blocked sources. An optional model step needs a separate budget and public documentation only.
 
 The audit flags a documented feature enabled in one reference tool but explicitly disabled or awaiting sign-in on another compatible target. Missing records, unresolved product evidence and unsupported features remain separate. Inspect **All settings** and **No record** for incomplete coverage. The demo uses an explicit feature allowlist and connector inventories. In a live deployment compare the observed state against approved policy and documented exceptions before changing it.

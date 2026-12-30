@@ -1,5 +1,15 @@
 # AI Tools Observatory
 
+**Start with the [implementation handoff](IMPLEMENTATION.md)** to build the data service behind the comparison and access tables. It describes how Pi Durable agents would maintain a versioned JSON catalog, collect read-only evidence in an authorized environment, map comparable capabilities and generate flat views. The [proofs of concept](docs/validation.md) distinguish tested behavior from checks that require a real tenant.
+
+Use the [Pi Durable strategy guide](docs/strategies.md) to choose how agents divide work, what they can reuse, what needs independent review and how to recover a failed run. The [offline experiments](docs/strategy-lab.md) replay the example's 36 pending assessments without credentials.
+
+For browser-only settings, [save the HTML, live control values and a scoped screenshot](docs/html-capture.md). The comparison covers four HTML parsers and two local OCR engines. It explains which fields can be recovered offline and which require a fresh observation.
+
+This repository contains the design and a frozen example. No collectors run here. Keep tenant records and agent state out of this public site.
+
+## Dashboard reference
+
 [Open the English dashboard](https://gvillarroel.github.io/ai-tools-observatory/) · [Compare models](https://gvillarroel.github.io/ai-tools-observatory/#models) · [Replication guide](REPLICATION.md) · [Release measurements](https://github.com/gvillarroel/ai-tools-observatory/blob/main/release.json)
 
 Explore how an organization of 15,000 people might use six AI tools. The example covers September, October and November 2026. It includes 150 teams across three divisions. The 18 people in Platform Engineering are part of those totals.
